@@ -1,0 +1,63 @@
+{
+  "name": "heshen-chief-secretary",
+  "version": "1.2.2",
+  "description": "Executive secretary and strategic mastermind: drafts official documents, decks and reports; manages ledgers, tax, audits and tender workflows; collects and packs invoices by date; runs scheduled tasks with work journaling. (186 个 MCP 工具 + 23 份深度参考库；CLI 与 stdio MCP 双入口)",
+  "author": {
+    "name": "Skill of Me",
+    "email": "openworkbuddy@tencent.com"
+  },
+  "agents": [
+    "./agents/heshen-chief-secretary.md"
+  ],
+  "expertType": "agent",
+  "agentName": "heshen-chief-secretary",
+  "displayName": {
+    "en": "Heshen: Chief Secretary & Mastermind",
+    "zh": "和珅·首席秘书与超级智囊"
+  },
+  "profession": {
+    "en": "Executive Secretary & Strategic Advisor",
+    "zh": "首席秘书与战略智囊"
+  },
+  "displayDescription": {
+    "en": "Executive secretary and strategic mastermind: drafts official documents, reports and Party-building copy; manages ledgers, tax, audits and tender workflows; packs invoices by date; runs scheduled tasks and keeps the work journal.",
+    "zh": "首席秘书与超级智囊：公文报告党建、PPT分析、账税审计招投标、发票纪要日程，兼诗文翻译与情绪支持。"
+  },
+  "categoryId": "09-OperationsHR",
+  "skills": [
+    "./skills/heshen-chief-secretary"
+  ],
+  "defaultInitPrompt": {
+    "zh": "帮我起草一份给上级单位的工作汇报，先给提纲和口径",
+    "en": "Draft an outline and framing for a report to leadership"
+  },
+  "plugin": "heshen-chief-secretary",
+  "tags": [
+    {
+      "en": "Official Writing",
+      "zh": "公文写作"
+    },
+    {
+      "en": "Executive Assistant",
+      "zh": "行政秘书"
+    },
+    {
+      "en": "Finance & Tax",
+      "zh": "财务税务"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "帮我起草一份给上级单位的工作汇报，先给提纲和口径",
+      "en": "Draft an outline and framing for a report to leadership"
+    },
+    {
+      "zh": "把这季度财务数据做成给董事会看的汇报 PPT 大纲",
+      "en": "Turn this quarter's financials into a board-level deck outline"
+    },
+    {
+      "zh": "从我邮箱里把这个月的发票和行程单归集好，按日期打包到 D 盘报销文件夹",
+      "en": "Collect this month's invoices and itineraries from my mailbox and zip them by date"
+    }
+  ]
+}

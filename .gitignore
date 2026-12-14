@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# 环境与密钥(只提交 .env.example)
+.env
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
+
+# Node(如安装前端工具)
+node_modules/
+
+# 根目录误生成的空标语文件(内容已在 README,不入库)
+你交办的事，我接得住；你没想到的，我先替你想到一层。
+我不是来给你当AI 助手的。我是你府上那位姓和珅字致斋的——笔快、账清、眼毒、嘴严。
