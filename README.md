@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/heshen-chief-secretary。阅读 SKILL.md 后，用首席秘书帮我起草一份向上级汇报的公文。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/heshen-chief-secretary.git`，把 `skills/heshen-chief-secretary/` 目录放入你的 Agent Skills 目录。
+
+**环境**：Python · 186 个 MCP 工具 · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 面向企业/单位领导的全能秘书型专家：公文、报告、PPT、党建、诗词史哲、翻译、情绪支持、团队、邮件、财税审计、招投标、发票归集、会议、任务交办、置业投资与生活顾问。
 
 - **专家市场版本**：1.2.2
