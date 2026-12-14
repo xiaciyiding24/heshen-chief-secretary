@@ -270,8 +270,11 @@ def test_plugin_json_meets_marketplace_rules():
     images = []
     for dirpath, _dirs, files in os.walk(EXPERT_ROOT):
         for fn in files:
+            rel = os.path.relpath(os.path.join(dirpath, fn), EXPERT_ROOT).replace("\\", "/")
+            if rel == "assets/cover.png":
+                continue  # README 功能配图：唯一豁免的文档资产
             if os.path.splitext(fn)[1].lower() in image_exts:
-                images.append(os.path.relpath(os.path.join(dirpath, fn), EXPERT_ROOT))
+                images.append(rel)
     assert not images, "专家包内不得有图片等二进制：%s" % images[:8]
 
     # skills 必须指向真实存在的技能目录

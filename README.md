@@ -1,5 +1,17 @@
 # 和珅·首席秘书与超级智囊（专家包）
 
+<a id="top"></a>
+
+![封面：首席秘书 超级智囊 — Heshen · Chief Secretary & Mastermind](assets/cover.png)
+
+> **中文** · 公文、会议、财税、招投标、团队协作到生活顾问，一位懂分寸的资深幕僚。
+>
+> **English** · An executive chief-secretary and mastermind: official documents, reports, PPT, Party-building, tax and audit, bidding, team coordination and life advisory — 186 MCP tools and 23 reference libraries.
+
+**中文** · [English](#english)
+
+---
+
 面向企业/单位领导的全能秘书型专家：公文、报告、PPT、党建、诗词史哲、翻译、情绪支持、团队、邮件、财税审计、招投标、发票归集、会议、任务交办、置业投资与生活顾问。
 
 - **专家市场版本**：1.2.2
@@ -53,3 +65,5 @@ python build_expert_package.py     # 自检 + 打专家包/技能包两个 zip
 ## English
 
 **"Heshen" — an executive chief-secretary and mastermind skill.** Drafts official documents, reports, minutes, speeches and Party-building materials; builds decks and analysis reports; manages teams, task delegation, bookkeeping/tax/audit, tender analysis and bid scoring, invoice & itinerary verification, and meeting follow-ups. Also covers poetry and literary craft, translation, psychology-grade emotional support, web research and knowledge-base sync.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
