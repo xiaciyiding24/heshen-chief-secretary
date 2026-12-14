@@ -25,7 +25,9 @@
 
 **2. 下载 ZIP / Download ZIP**
 
-[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/heshen-chief-secretary/releases/latest/download/heshen-chief-secretary.zip) [![All 25 Skills](https://img.shields.io/badge/All_25_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
+[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/heshen-chief-secretary/releases/latest/download/heshen-chief-secretary.zip) [![All 29 Skills](https://img.shields.io/badge/All_29_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
+
+⭐ [喜欢就点个 Star / Star this repo](https://github.com/xiaciyiding24/heshen-chief-secretary/stargazers) — 你的 Star 会帮助更多人发现这个 Skill。/ Your star helps more people discover it.
 
 解压后，把`skills/heshen-chief-secretary/` 目录放进 Agent 的 Skills 目录；也可以从命令行安装：
 
