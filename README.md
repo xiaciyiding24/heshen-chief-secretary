@@ -48,3 +48,8 @@ python build_expert_package.py     # 自检 + 打专家包/技能包两个 zip
 
 - **技能入口**（[open.workbuddy.cn/docs/skill](https://open.workbuddy.cn/docs/skill)）：上传同级 `heshen-chief-secretary-skill-<版本>.zip`。包内为 `heshen-chief-secretary/SKILL.md` + `references/` + `scripts/` + 运行时入口，不含 `tests/`、`conftest.py`、`pyproject.toml` 等开发文件；整包零二进制、目录最多两级、≤3MB。
 - **专家入口**（[open.workbuddy.cn/docs/expert](https://open.workbuddy.cn/docs/expert)）：上传 `heshen-chief-secretary/` 文件夹，或 `heshen-chief-secretary-expert-<版本>.zip`。清单不写 `avatar` 字段；表单要头像时单独上传 `_avatar_assets/heshen-chief-secretary-expert.png`，不要放回包内。
+****
+
+## English
+
+**"Heshen" — an executive chief-secretary and mastermind skill.** Drafts official documents, reports, minutes, speeches and Party-building materials; builds decks and analysis reports; manages teams, task delegation, bookkeeping/tax/audit, tender analysis and bid scoring, invoice & itinerary verification, and meeting follow-ups. Also covers poetry and literary craft, translation, psychology-grade emotional support, web research and knowledge-base sync.
