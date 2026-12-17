@@ -4,9 +4,9 @@
 
 ![封面：首席秘书 超级智囊 — Heshen · Chief Secretary & Mastermind](assets/cover.png)
 
-> **中文** · 公文、会议、财税、招投标、团队协作到生活顾问，一位懂分寸的资深幕僚。
+> **中文** · 和珅·首席秘书与超级智囊：公文报告、党建 PPT、团队任务、账税审计、招投标解析、会议督办，兼诗文翻译与情绪支持
 >
-> **English** · An executive chief-secretary and mastermind: official documents, reports, PPT, Party-building, tax and audit, bidding, team coordination and life advisory — 186 MCP tools and 23 reference libraries.
+> **English** · Heshen, chief secretary and mastermind: official documents, decks, team tasks, bookkeeping and tax, tender analysis, meeting follow-ups, plus poetry and a listening ear
 
 **中文** · [English](#english)
 
