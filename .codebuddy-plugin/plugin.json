@@ -1,6 +1,7 @@
 {
   "name": "heshen-chief-secretary",
   "version": "1.2.2",
+  "license": "MIT",
   "description": "Executive secretary and strategic mastermind: drafts official documents, decks and reports; manages ledgers, tax, audits and tender workflows; collects and packs invoices by date; runs scheduled tasks with work journaling. (186 个 MCP 工具 + 23 份深度参考库；CLI 与 stdio MCP 双入口)",
   "author": {
     "name": "Skill of Me",

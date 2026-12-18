@@ -22,6 +22,7 @@ metadata:
   mcp_tools: 186
   reference_libs: 23
   python: "3.9+ stdlib only"
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch, WebSearch
 ---
 
 # 珅府 · 和珅（首席秘书与超级智囊）

@@ -96,3 +96,11 @@ python build_expert_package.py     # 自检 + 打专家包/技能包两个 zip
 **"Heshen" — an executive chief-secretary and mastermind skill.** Drafts official documents, reports, minutes, speeches and Party-building materials; builds decks and analysis reports; manages teams, task delegation, bookkeeping/tax/audit, tender analysis and bid scoring, invoice & itinerary verification, and meeting follow-ups. Also covers poetry and literary craft, translation, psychology-grade emotional support, web research and knowledge-base sync.
 
 <p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
+
+---
+
+## License / 许可
+
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
