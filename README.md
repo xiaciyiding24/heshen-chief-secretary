@@ -34,6 +34,9 @@
 解压后，把`skills/heshen-chief-secretary/` 目录放进 Agent 的 Skills 目录；也可以从命令行安装：
 
 ```bash
+# 一条命令安装（推荐，自动识别 SKILL.md）/ one-command install via skills CLI
+npx skills@latest add xiaciyiding24/heshen-chief-secretary
+# 或者 / or clone the repo
 git clone https://github.com/xiaciyiding24/heshen-chief-secretary.git
 ```
 
