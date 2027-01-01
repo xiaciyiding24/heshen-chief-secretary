@@ -8,7 +8,7 @@
 >
 > **English** · Heshen, chief secretary and mastermind: official documents, decks, team tasks, bookkeeping and tax, tender analysis, meeting follow-ups, plus poetry and a listening ear
 
-**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/heshen-chief-secretary/releases/latest/download/heshen-chief-secretary.zip) · [All 29 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
+**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/heshen-chief-secretary/releases/latest/download/heshen-chief-secretary.zip) · [All 30 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
 
 **中文** · [English](#english)
 
@@ -27,7 +27,7 @@
 
 **2. 下载 ZIP / Download ZIP**
 
-[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/heshen-chief-secretary/releases/latest/download/heshen-chief-secretary.zip) [![All 29 Skills](https://img.shields.io/badge/All_29_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
+[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/heshen-chief-secretary/releases/latest/download/heshen-chief-secretary.zip) [![All 30 Skills](https://img.shields.io/badge/All_30_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
 
 ⭐ [喜欢就点个 Star / Star this repo](https://github.com/xiaciyiding24/heshen-chief-secretary/stargazers) — 你的 Star 会帮助更多人发现这个 Skill。/ Your star helps more people discover it.
 
